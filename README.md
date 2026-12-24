@@ -13,7 +13,8 @@ Guía XMLTV de Movistar+ en ventanas de 1, 2 y 7 días, con catch-up de 4 y
 
 Los cinco se regeneran cada día (04:10) y se publican en este repositorio.
 Cada canal lleva el `tvg-id` de la lista M3U como id XMLTV, el nombre como
-`display-name` y el logo oficial. Los `.xml` sin comprimir no se publican.
+`display-name` y el logo oficial. Solo se publican canales con programas.
+Los `.xml` sin comprimir no se publican.
 
 ## Consumo
 
