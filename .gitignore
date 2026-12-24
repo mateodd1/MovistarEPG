@@ -1,4 +1,6 @@
 epg*.xml
 epg*.xml.tmp
+catchup*.xml
+catchup*.xml.tmp
 logs/
 __pycache__/
