@@ -7,9 +7,9 @@ Guía XMLTV de Movistar+ en ventanas de 1, 2 y 7 días, con catch-up de 4 y
 | --- | --- | --- |
 | `epg1.xml.gz` | 1 día (hoy) | ~3.300 pases |
 | `epg2.xml.gz` | 2 días (hoy + mañana) | ~6.700 pases |
-| `epg7.xml.gz` | 7 días (hoy .. +6) | ~23.000 pases |
-| `catchup4.xml.gz` | `[hoy-4, hoy+7)` | ~36.000 pases |
-| `catchup7.xml.gz` | `[hoy-7, hoy+7)` | ~46.000 pases |
+| `epg7.xml.gz` | 7 días (hoy .. +6) | ~24.000 pases |
+| `catchup4.xml.gz` | `[hoy-4, hoy+7)` | ~39.000 pases |
+| `catchup7.xml.gz` | `[hoy-7, hoy+7)` | ~49.000 pases |
 
 Los cinco se regeneran cada día (04:10) y se publican en este repositorio.
 Cada canal lleva el `tvg-id` de la lista M3U como id XMLTV, el nombre como
